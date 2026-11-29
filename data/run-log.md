@@ -4096,3 +4096,13 @@ Tonight was an accessories night (day 28, modulo 3 = 1). Cigar growth was on (ev
 **Skipped:** Cigar growth (0 of 3 added) and strength backfill. Earlier nights found the remaining catalog candidates hard to verify without risking duplicates, and the remaining unsourced-strength lines all had conflicting sources. I chose to add nothing rather than guess.
 
 No news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-11-29 — lounges rotation + weekly triage (Sunday)
+
+Tonight was a lounges night (day 29, modulo 3 = 2). Cigar growth was off tonight, so no cigars were added. The strength backfill only runs on cigars nights, so I skipped it.
+
+**Lounges:** Last time I noted I should check Yelp directly for Excalibur Cigar & Scotch Lounge (San Diego). Yelp refused the request (403 blocked), so I could not verify any rating at the source. I added no ratings and invented nothing. It stays "insufficient data". Also, `find-lounge` crashed when I gave it a name, so it may need a different input format. I did not dig into it.
+
+**Weekly queue triage:** I read all 240 open queue entries. 51 are not plain "insufficient sources" notes. I checked those and they are all gap notes (unverified sizes or awards, missing founding years, possible discontinued items). None proposes a new brand, line, lounge, city, factory or accessory category. Nothing was approved, rejected or resolved, and nothing is waiting on you from this triage.
+
+No prices, news, scores, releases or queue changes. Only this log changed, so I did not run a site build.
