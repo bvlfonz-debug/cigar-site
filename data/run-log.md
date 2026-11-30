@@ -4106,3 +4106,13 @@ Tonight was a lounges night (day 29, modulo 3 = 2). Cigar growth was off tonight
 **Weekly queue triage:** I read all 240 open queue entries. 51 are not plain "insufficient sources" notes. I checked those and they are all gap notes (unverified sizes or awards, missing founding years, possible discontinued items). None proposes a new brand, line, lounge, city, factory or accessory category. Nothing was approved, rejected or resolved, and nothing is waiting on you from this triage.
 
 No prices, news, scores, releases or queue changes. Only this log changed, so I did not run a site build.
+
+## 2026-11-30 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 30, modulo 3 = 0). Cigar growth was on (even day), but I did not attempt it tonight. Earlier nights found remaining candidates hard to verify without risking near-duplicates, and I chose to add nothing rather than guess.
+
+**Releases:** One new calendar entry: Queen of the West Noir (second blend, the brand's first maduro and first box-pressed release), per a halfwheel search result dated Nov 16. The source link points to halfwheel's Nov 16 listing page, not the exact article, and no shipping month was stated, so I left the month blank. I wrote no news brief.
+
+**Strength backfill:** Skipped. The 5 lines still unsourced had conflicting or missing sources on earlier nights, and I did not re-search them.
+
+No price refresh, score changes, queue changes or errors.
