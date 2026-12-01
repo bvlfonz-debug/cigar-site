@@ -4116,3 +4116,11 @@ Tonight was a cigars night (day 30, modulo 3 = 0). Cigar growth was on (even day
 **Strength backfill:** Skipped. The 5 lines still unsourced had conflicting or missing sources on earlier nights, and I did not re-search them.
 
 No price refresh, score changes, queue changes or errors.
+
+## 2026-12-01 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 1, modulo 3 = 1). Cigar growth was off tonight, and the strength backfill only runs on cigars nights, so I skipped both.
+
+**Accessories:** I ran one search for a third-source lead on the Xikar Crystal Gel Humidifier Jar (4 oz). It turned up only retailer listings and customer reviews, with no independent review. The one usable figure is a Neptune Cigar retailer average (4.53 from 107 reviews), but that is a single source and the listing may not be the exact same product. I added no reviews, prices or scores, because it can't reach the 3-source minimum and I won't guess.
+
+No news, queue changes or errors. Only this log changed, so I did not run a site build.
