@@ -4124,3 +4124,11 @@ Tonight was an accessories night (day 1, modulo 3 = 1). Cigar growth was off ton
 **Accessories:** I ran one search for a third-source lead on the Xikar Crystal Gel Humidifier Jar (4 oz). It turned up only retailer listings and customer reviews, with no independent review. The one usable figure is a Neptune Cigar retailer average (4.53 from 107 reviews), but that is a single source and the listing may not be the exact same product. I added no reviews, prices or scores, because it can't reach the 3-source minimum and I won't guess.
 
 No news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-02 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 2, modulo 3 = 2). Cigar growth was on (even day), but I did not attempt it tonight. The catalog already has many sizes for the big brands I checked (Oliva, My Father, Arturo Fuente), so a new size is likely to be a near-duplicate. I added nothing rather than risk it. The strength backfill only runs on cigars nights, so I skipped it.
+
+**Lounges:** Churchill's Fine Cigars (Phoenix) has 2 ratings (Google, Yelp) and needs a third to show a Codex Score. A search found only a Foursquare listing (8.6/10 from a handful of tips) and no TripAdvisor page. I couldn't open the Foursquare page to confirm the figure, and it is a very thin sample. I added no rating and invented nothing. It stays "insufficient data".
+
+No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
