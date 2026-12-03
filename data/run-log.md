@@ -4132,3 +4132,14 @@ Tonight was a lounges night (day 2, modulo 3 = 2). Cigar growth was on (even day
 **Lounges:** Churchill's Fine Cigars (Phoenix) has 2 ratings (Google, Yelp) and needs a third to show a Codex Score. A search found only a Foursquare listing (8.6/10 from a handful of tips) and no TripAdvisor page. I couldn't open the Foursquare page to confirm the figure, and it is a very thin sample. I added no rating and invented nothing. It stays "insufficient data".
 
 No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-03 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 3, modulo 3 = 0). Cigar growth was off tonight (odd day), so I added no new cigars.
+
+**Strength backfill:** I checked two lines and filled none, because sources disagree and I won't guess.
+- Garofalo La Famiglia: reviewers say Connecticut is mild-to-medium and Maduro is medium to medium-full. Sun Grown has no rating, and the line covers all three wrappers.
+- Bandolero Serie T: retailers split between Full, Medium-Full and Medium.
+Asylum, DBL and Gispert were not attempted. Asylum and DBL are multi-variant lines, and Gispert has no wrapper sourced.
+
+No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
