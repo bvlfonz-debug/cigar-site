@@ -4143,3 +4143,11 @@ Tonight was a cigars night (day 3, modulo 3 = 0). Cigar growth was off tonight (
 Asylum, DBL and Gispert were not attempted. Asylum and DBL are multi-variant lines, and Gispert has no wrapper sourced.
 
 No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-04 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 4, modulo 3 = 1). Cigar growth was on (even day), but I did not attempt it. Earlier nights found remaining candidates hard to verify without risking near-duplicates, so I added nothing rather than guess. The strength backfill only runs on cigars nights, so I skipped it.
+
+**Accessories:** I did no new research tonight. The Xikar Crystal Gel Humidifier Jar still has only one usable source, so it stays "insufficient data". I added no reviews, prices or scores.
+
+No news, queue changes or errors. Only this log changed, so I did not run a site build.
