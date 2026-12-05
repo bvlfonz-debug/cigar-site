@@ -4151,3 +4151,11 @@ Tonight was an accessories night (day 4, modulo 3 = 1). Cigar growth was on (eve
 **Accessories:** I did no new research tonight. The Xikar Crystal Gel Humidifier Jar still has only one usable source, so it stays "insufficient data". I added no reviews, prices or scores.
 
 No news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-05 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 5, modulo 3 = 2). Cigar growth was off tonight, so I added no new cigars. The strength backfill only runs on cigars nights, so I skipped it.
+
+**Lounges:** Churchill's Fine Cigars (Phoenix) is the only lounge with 2 ratings (Google 4.7, Yelp 4.5). I searched again for a third source and found no TripAdvisor page. The other hits were directory listings and an old Phoenix New Times award, which don't count as an independent rating. I added no rating and invented nothing. It stays "insufficient data".
+
+No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
