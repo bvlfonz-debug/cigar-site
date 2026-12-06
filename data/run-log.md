@@ -4159,3 +4159,23 @@ Tonight was a lounges night (day 5, modulo 3 = 2). Cigar growth was off tonight,
 **Lounges:** Churchill's Fine Cigars (Phoenix) is the only lounge with 2 ratings (Google 4.7, Yelp 4.5). I searched again for a third source and found no TripAdvisor page. The other hits were directory listings and an old Phoenix New Times award, which don't count as an independent rating. I added no rating and invented nothing. It stays "insufficient data".
 
 No prices, news, scores, releases, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-06 — cigars rotation (Sunday, heavier run)
+
+Tonight was a cigars night (day 6, modulo 3 = 0), and cigar growth was on.
+
+**New cigars added (2 of the 6 targeted):**
+- Padrón Dámaso No. 32 (5.25x52). It is confirmed on Padrón's own site, halfwheel and several retailers. It is a Cigar Aficionado 89 (Oct 2025), but that is one source, so it shows "insufficient data".
+- Ashton Heritage Puro Sol Double Corona (7x52). It is confirmed by many retailers. It is a Cigar Aficionado 89 (Aug 2008), also one source. Retailers disagree on the wrapper (Ecuadorian Habano vs Cameroon). I left the line's wrapper as it was.
+- Both sizes sit close to an existing size in their lines. I added them because they are separate, officially named SKUs.
+
+**Skipped:**
+- Four Kicks Piramide: discontinued, and only an old retailer page lists it.
+- Joya Silver: all four sizes were already catalogued.
+- I stopped at 2 rather than rush the rest, since other queued leads had no live sources.
+
+**Strength backfill:** I filled none. All 5 lines on the list are the same multi-variant or unsourced ones that conflicted on 3 Dec.
+
+**Queue triage:** I scanned the queue (about 240 items). There were no new-brand, new-line, new-lounge or new-factory proposals needing a decision. The rest are informational gaps, which I left alone.
+
+No price, news or release changes. No errors.
