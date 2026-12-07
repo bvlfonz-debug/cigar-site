@@ -4179,3 +4179,11 @@ Tonight was a cigars night (day 6, modulo 3 = 0), and cigar growth was on.
 **Queue triage:** I scanned the queue (about 240 items). There were no new-brand, new-line, new-lounge or new-factory proposals needing a decision. The rest are informational gaps, which I left alone.
 
 No price, news or release changes. No errors.
+
+## 2026-12-07 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 7, modulo 3 = 1). Cigar growth was off tonight, and the strength backfill only runs on cigars nights, so I skipped both.
+
+**Accessories:** I searched for a second source on the TISFA Acrylic Desktop Cigar Humidor (it has 2 so far: Plush Cigars and Amazon). The only hits were a Swiss Cuban Cigars blog pick, auto-generated review-aggregator pages and a Fakespot summary. None gives a clear, independent, dated score I could cite honestly. I added no reviews, prices or scores, so it stays "insufficient data".
+
+No news, queue changes or errors. Only this log changed, so I did not run a site build.
