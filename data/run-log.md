@@ -4187,3 +4187,16 @@ Tonight was an accessories night (day 7, modulo 3 = 1). Cigar growth was off ton
 **Accessories:** I searched for a second source on the TISFA Acrylic Desktop Cigar Humidor (it has 2 so far: Plush Cigars and Amazon). The only hits were a Swiss Cuban Cigars blog pick, auto-generated review-aggregator pages and a Fakespot summary. None gives a clear, independent, dated score I could cite honestly. I added no reviews, prices or scores, so it stays "insufficient data".
 
 No news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-08 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 8, modulo 3 = 2). Cigar growth was on tonight. The strength backfill only runs on cigars nights, so I skipped it.
+
+**Lounges:** I looked for a third rating for Holt's Cigar Company (Philadelphia), which has 1. I found Foursquare (8.7/10, 95 ratings) and an unclaimed Birdeye page, but no TripAdvisor page. Birdeye doesn't say which location it covers. I added no rating, so it stays "insufficient data".
+
+**New cigar added (1 of the 3 targeted):**
+- Oliva Serie V Melanio Petit Corona (4.5x46). It is confirmed by halfwheel's launch coverage, JR Cigars, Cigars International and others. It is a Cigar Aficionado 89, but I couldn't confirm the date, so I added no critic citation. It shows "insufficient data". It is well away from every existing Melanio size.
+
+**Skipped:** The Melanio yearly limited editions and the Desocio are either already in the catalog or too thinly sourced. I stopped at 1 rather than rush.
+
+No prices, news, queue changes or errors.
