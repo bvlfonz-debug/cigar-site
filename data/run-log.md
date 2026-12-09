@@ -4200,3 +4200,14 @@ Tonight was a lounges night (day 8, modulo 3 = 2). Cigar growth was on tonight. 
 **Skipped:** The Melanio yearly limited editions and the Desocio are either already in the catalog or too thinly sourced. I stopped at 1 rather than rush.
 
 No prices, news, queue changes or errors.
+
+## 2026-12-09 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 9, modulo 3 = 0). Cigar growth was off tonight, so I added no new cigars.
+
+**Strength backfill:** I filled none. I checked two lines and left both unsourced:
+- Bandolero Serie T (Traficantes): retailers disagree (some say full, others medium-full), and it varies by size.
+- Gispert: sources range from mild-medium to medium, and the Intenso variant is stronger. That is too mixed to call.
+- Asylum, DBL Baseball Bat and Garofalo La Famiglia: not checked, because they are multi-variant lines that conflicted before.
+
+I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes or errors. Only this log changed, so I did not run a site build.
