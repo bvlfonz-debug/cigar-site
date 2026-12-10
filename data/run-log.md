@@ -4211,3 +4211,13 @@ Tonight was a cigars night (day 9, modulo 3 = 0). Cigar growth was off tonight, 
 - Asylum, DBL Baseball Bat and Garofalo La Famiglia: not checked, because they are multi-variant lines that conflicted before.
 
 I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-10 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 10, modulo 3 = 1). Cigar growth was on tonight.
+
+**Accessories:** I added no reviews, prices or scores. I didn't research new sources for the thinly-sourced items, so they all stay "insufficient data".
+
+**Cigar growth (0 of the 3 targeted):** I checked My Father's lines already in the catalog, Le Bijou 1922 and The Judge. One search for Le Bijou returned only unrelated results. A second search for The Judge turned up no size that isn't already catalogued. Every size I found was already on file or only appeared in other My Father lines. I added nothing rather than risk a near-duplicate.
+
+No prices, news, queue changes or errors. Only this log changed, so I did not run a site build.
