@@ -4221,3 +4221,11 @@ Tonight was an accessories night (day 10, modulo 3 = 1). Cigar growth was on ton
 **Cigar growth (0 of the 3 targeted):** I checked My Father's lines already in the catalog, Le Bijou 1922 and The Judge. One search for Le Bijou returned only unrelated results. A second search for The Judge turned up no size that isn't already catalogued. Every size I found was already on file or only appeared in other My Father lines. I added nothing rather than risk a near-duplicate.
 
 No prices, news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-11 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 11, modulo 3 = 2). Cigar growth was off tonight, so I added no new cigars.
+
+**Lounges:** Churchill's Fine Cigars (Phoenix) is the only lounge with 2 ratings (Google, Yelp). I looked for a third and found no TripAdvisor page. The only other hits were MapQuest and Phoenix New Times, which are not clean independent rating aggregates. I added no rating, so it stays "insufficient data".
+
+No prices, news, queue changes or errors. Only this log changed, so I did not run a site build.
