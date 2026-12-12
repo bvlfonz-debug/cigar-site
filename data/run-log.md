@@ -4229,3 +4229,16 @@ Tonight was a lounges night (day 11, modulo 3 = 2). Cigar growth was off tonight
 **Lounges:** Churchill's Fine Cigars (Phoenix) is the only lounge with 2 ratings (Google, Yelp). I looked for a third and found no TripAdvisor page. The only other hits were MapQuest and Phoenix New Times, which are not clean independent rating aggregates. I added no rating, so it stays "insufficient data".
 
 No prices, news, queue changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-12 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 12, modulo 3 = 0). Cigar growth was on tonight.
+
+**Cigar growth (1 of the 3 targeted):** I added Oliva Connecticut Reserve Lonsdale (6.5 x 44). Retailers (JR Cigar, Cigar Aficionado, Cigar Place) confirm the size. It is far enough from every size already on file that it isn't a near-duplicate. A few retailers list it at 6.25", so I noted that in its summary. I didn't find a critic score for it, so it shows "insufficient data".
+- Skipped: Oliva Connecticut Reserve Petite Corona. The only source I found lists it at 4 x 38, and I couldn't cross-check that.
+- Skipped: Oliva Serie G Maduro Toro. Sources conflict on the binder and no source confirmed its exact specs.
+- Cigars International and Famous Smoke refused my page requests (403/406), so I relied on search results from other retailers.
+
+**Strength backfill:** I filled none. The five unsourced lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I didn't re-check them.
+
+I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes or errors.
