@@ -4242,3 +4242,13 @@ Tonight was a cigars night (day 12, modulo 3 = 0). Cigar growth was on tonight.
 **Strength backfill:** I filled none. The five unsourced lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I didn't re-check them.
 
 I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes or errors.
+
+## 2026-12-13 — accessories rotation (Sunday run)
+
+Tonight was an accessories night (day 13, modulo 3 = 1). Cigar growth was off tonight, so I added no new cigars and ran no strength backfill (that only runs on cigars nights).
+
+**Accessories:** The Cigar Log Book (Amazon and Goodreads) is the closest to the 3-source minimum, with 2 sources. One search for a third found no listing or rating, so I added nothing. It and the other thin accessories stay "insufficient data".
+
+**Weekly queue triage:** I checked all 240 queued items. None proposes a new brand, line, lounge, city, factory or accessory category. They are all gap-notes on things already in the catalog (thin sources, unverified sizes or awards, conflicting facts, missing founding years). Those need no decision, so I approved, rejected and added nothing, and the owner has nothing to decide from this pass.
+
+No prices, news, score changes or errors. Only this log changed, so I did not run a site build.
