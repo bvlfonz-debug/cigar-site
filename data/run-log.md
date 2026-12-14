@@ -4252,3 +4252,15 @@ Tonight was an accessories night (day 13, modulo 3 = 1). Cigar growth was off to
 **Weekly queue triage:** I checked all 240 queued items. None proposes a new brand, line, lounge, city, factory or accessory category. They are all gap-notes on things already in the catalog (thin sources, unverified sizes or awards, conflicting facts, missing founding years). Those need no decision, so I approved, rejected and added nothing, and the owner has nothing to decide from this pass.
 
 No prices, news, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-14 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 14, modulo 3 = 2). Cigar growth was on tonight.
+
+**Cigar growth (1 of the 3 targeted):** I added Liga Privada T52 Robusto (5 x 54, Drew Estate). Drew Estate's own page, Neptune and Cigar Aficionado all confirm the size, and it is far from the T52 sizes already on file (Toro 6 x 52, Flying Pig). No flavor description or critic score found, so the summary covers the blend only and it shows "insufficient data".
+- Skipped: more Oliva Connecticut Reserve sizes. Every confirmed size is already catalogued; the only others I know of were skipped on earlier nights.
+- I stopped at one to keep the run lean.
+
+**Lounges:** I did not search for new ratings tonight. The 12-11 search for a third Churchill's Fine Cigars rating found nothing, and I did not repeat it. No lounge changes.
+
+No prices, news, queue changes or errors. The site build passed.
