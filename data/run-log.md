@@ -4264,3 +4264,11 @@ Tonight was a lounges night (day 14, modulo 3 = 2). Cigar growth was on tonight.
 **Lounges:** I did not search for new ratings tonight. The 12-11 search for a third Churchill's Fine Cigars rating found nothing, and I did not repeat it. No lounge changes.
 
 No prices, news, queue changes or errors. The site build passed.
+
+## 2026-12-15 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 15, modulo 3 = 0). Cigar growth was off tonight, so I added no new cigars.
+
+**Strength backfill:** I filled none. I ran one search for Gispert. Retailers and reviewers say mild-to-medium or medium, and the Maduro and Intenso variants read fuller, so the sources conflict and I left it unsourced. Asylum, Bandolero, DBL and Garofalo are multi-variant lines that conflicted on earlier nights, so I skipped them.
+
+I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes, score changes or errors. Only this log changed, so I did not run a site build.
