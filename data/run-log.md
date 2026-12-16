@@ -4272,3 +4272,13 @@ Tonight was a cigars night (day 15, modulo 3 = 0). Cigar growth was off tonight,
 **Strength backfill:** I filled none. I ran one search for Gispert. Retailers and reviewers say mild-to-medium or medium, and the Maduro and Intenso variants read fuller, so the sources conflict and I left it unsourced. Asylum, Bandolero, DBL and Garofalo are multi-variant lines that conflicted on earlier nights, so I skipped them.
 
 I did not run price refreshes or news ingestion tonight, to keep the run lean. No queue changes, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-16 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 16, modulo 3 = 1). Cigar growth was on tonight.
+
+**Accessories:** I searched for a second rating for the Lotus Brawn table lighter (it has 1 source). I found only a retailer listing and a comparison article that gave no score for it, so I added nothing. All thin accessories stay "insufficient data".
+
+**Cigar growth (0 of the 3 targeted):** I looked at My Father Flor de las Antillas for a missing size. Sources disagree on the Toro (6 x 52 or 6.5 x 52). The other sizes found are either already on file or are retailer or club exclusives (Benelux Robusto Grande, TAA Lancero). That isn't a clean, verifiable candidate, so I added nothing rather than risk a duplicate or a wrong spec.
+
+No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
