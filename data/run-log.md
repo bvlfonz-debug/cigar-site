@@ -4282,3 +4282,11 @@ Tonight was an accessories night (day 16, modulo 3 = 1). Cigar growth was on ton
 **Cigar growth (0 of the 3 targeted):** I looked at My Father Flor de las Antillas for a missing size. Sources disagree on the Toro (6 x 52 or 6.5 x 52). The other sizes found are either already on file or are retailer or club exclusives (Benelux Robusto Grande, TAA Lancero). That isn't a clean, verifiable candidate, so I added nothing rather than risk a duplicate or a wrong spec.
 
 No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-17 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 17, modulo 3 = 2). Cigar growth was off tonight, so I added no new cigars.
+
+**Lounges:** Churchill's Fine Cigars (Phoenix) is still the only lounge with 2 ratings. I checked it on 12-11 and found no clean third source. Every other lounge has only 1 rating. I did not repeat those searches, so no lounge changes. All of them stay "insufficient data".
+
+No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
