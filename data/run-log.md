@@ -4290,3 +4290,13 @@ Tonight was a lounges night (day 17, modulo 3 = 2). Cigar growth was off tonight
 **Lounges:** Churchill's Fine Cigars (Phoenix) is still the only lounge with 2 ratings. I checked it on 12-11 and found no clean third source. Every other lounge has only 1 rating. I did not repeat those searches, so no lounge changes. All of them stay "insufficient data".
 
 No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-18 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 18, modulo 3 = 0). Cigar growth was on tonight.
+
+**Cigar growth (1 of the 3 targeted):** I added Liga Privada T52 Belicoso (6 x 52, Drew Estate). Drew Estate's own page, Cigar Aficionado, Neptune and J&R all confirm the size and blend. It is a new size on the T52 line (Toro, Robusto and Flying Pig were already on file). Retailers disagree on the wrapper wording (sun-grown or not), so I used only the Drew Estate blend description. Cigar Aficionado says medium-full, some retailers say full. No flavor notes or critic score were catalogued, so it shows "insufficient data". I stopped at one to keep the run lean.
+
+**Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them rather than search again.
+
+No prices, news, queue changes, score changes or errors. The site build passed.
