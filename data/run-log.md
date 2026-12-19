@@ -4300,3 +4300,11 @@ Tonight was a cigars night (day 18, modulo 3 = 0). Cigar growth was on tonight.
 **Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them rather than search again.
 
 No prices, news, queue changes, score changes or errors. The site build passed.
+
+## 2026-12-19 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 19, modulo 3 = 1). Cigar growth was off tonight, so I added no new cigars.
+
+**Accessories:** The Cigar Log Book is still the only item with 2 sources. I did one more search for a third rating and found no listing or score for it, only other cigar journals. I added nothing. All thin accessories stay "insufficient data".
+
+No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
