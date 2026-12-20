@@ -4308,3 +4308,17 @@ Tonight was an accessories night (day 19, modulo 3 = 1). Cigar growth was off to
 **Accessories:** The Cigar Log Book is still the only item with 2 sources. I did one more search for a third rating and found no listing or score for it, only other cigar journals. I added nothing. All thin accessories stay "insufficient data".
 
 No prices, news, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-20 — lounges rotation (Sunday, heavier run)
+
+Tonight was a lounges night (day 20, modulo 3 = 2). Cigar growth was on tonight.
+
+**Lounges:** I searched for a third rating for Casa de Montecristo in Boca Raton. I found Yelp and Google figures, but no TripAdvisor page, and the Yelp listing's address may be out of date. I added nothing, so it stays "insufficient data".
+
+**Cigar growth (3 of the 6 targeted):** I added three sizes to Drew Estate Undercrown Maduro: Robusto (5 x 54), Gordito (6 x 60) and Corona Viva (5 5/8 x 46). Drew Estate's own product page lists all three, and none was on file. Gran Toro and Corona Doble were already catalogued, and no existing size is close in dimensions. Retailers disagree on the Robusto (5 x 52 or 5 x 54), so I used the Drew Estate figure. The summaries use only the blend and flavor description on the official page. No critic scores were catalogued, so all three show "insufficient data". I stopped at three to keep the run lean.
+
+**Queue triage:** The queue has no new-entity proposals. Every open item is an informational gap note, so I resolved nothing.
+
+**Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them.
+
+No prices, news, score changes or errors. The site build passed.
