@@ -4322,3 +4322,13 @@ Tonight was a lounges night (day 20, modulo 3 = 2). Cigar growth was on tonight.
 **Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them.
 
 No prices, news, score changes or errors. The site build passed.
+
+## 2026-12-21 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 21, modulo 3 = 0). Cigar growth was off tonight, so I added no new cigars.
+
+**News/releases:** I ran one search for new releases. The only December 2026 item was the Villiger de Nicaragua Edición Limitada 2026, with a U.S. launch reported for December. I found no exact date or primary-source page I could open, so I added no release or news entry.
+
+**Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them.
+
+No prices, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
