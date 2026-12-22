@@ -4342,3 +4342,7 @@ Tonight was an accessories night (day 22, modulo 3 = 1). Cigar growth was on ton
 **News and calendar:** I added one brief and one calendar entry for the Vegueros 30th Anniversary cigar (Cigar Aficionado). I also saw a Lure "Last Cast III" item, but the page was blocked (403), so I left it out.
 
 **Accessories:** I searched again for a third rating for The Cigar Log Book and found none. Nothing added.
+
+**Prices:** I checked four JR Cigars listings (Padrón 1926 No. 35 Maduro, My Father Flor de las Antillas Toro, Montecristo White Toro, Rocky Patel Vintage 1990 Toro). All four show the same box price as the July check, and I recorded each as a new history point. I did only four of the usual 30 to keep the run lean.
+
+**Other:** No score changes, queue changes or strength backfill (that runs on cigar nights). The site build passed.
