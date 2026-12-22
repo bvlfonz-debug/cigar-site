@@ -4332,3 +4332,13 @@ Tonight was a cigars night (day 21, modulo 3 = 0). Cigar growth was off tonight,
 **Strength backfill:** I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant lines whose sources conflicted on earlier nights, so I skipped them.
 
 No prices, queue changes, score changes or errors. Only this log changed, so I did not run a site build.
+
+## 2026-12-22 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 22, modulo 3 = 1). Cigar growth was on tonight.
+
+**Cigar growth (3 of 3):** I added three sizes to Drew Estate Undercrown Shade: Robusto (5 x 54), Gordito (6 x 60) and Corona Doble (7 x 54). All are listed on Drew Estate's own page. I skipped Gran Toro (6 x 52) because it matches the "Toro" already on file, and left Corona Viva and Coronets for another night. No critic scores were catalogued, so all three show "insufficient data".
+
+**News and calendar:** I added one brief and one calendar entry for the Vegueros 30th Anniversary cigar (Cigar Aficionado). I also saw a Lure "Last Cast III" item, but the page was blocked (403), so I left it out.
+
+**Accessories:** I searched again for a third rating for The Cigar Log Book and found none. Nothing added.
