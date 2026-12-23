@@ -4346,3 +4346,11 @@ Tonight was an accessories night (day 22, modulo 3 = 1). Cigar growth was on ton
 **Prices:** I checked four JR Cigars listings (Padrón 1926 No. 35 Maduro, My Father Flor de las Antillas Toro, Montecristo White Toro, Rocky Patel Vintage 1990 Toro). All four show the same box price as the July check, and I recorded each as a new history point. I did only four of the usual 30 to keep the run lean.
 
 **Other:** No score changes, queue changes or strength backfill (that runs on cigar nights). The site build passed.
+
+## 2026-12-23 — lounges rotation (weekday, lean run)
+
+Tonight was a lounges night (day 23, modulo 3 = 2). Cigar growth was off, so I added no new cigars. Strength backfill only runs on cigar nights.
+
+**News and calendar:** I added one news brief and one calendar entry for J.C. Newman's The American Speaker Cannon (Cigar Dojo, released December 22). Cigar Coop pages were blocked (403), so I left out the Lure "Last Cast III" item I saw there.
+
+**Prices:** I recorded three JR Cigars box prices (Romeo y Julieta Reserva Real Toro, Liga Privada T52 Toro, Montecristo Epic Toro), all unchanged since July. I skipped My Father Le Bijou 1922 Toro because JR shows it as sold out. I did a few checks instead of 30 to keep the run lean.
