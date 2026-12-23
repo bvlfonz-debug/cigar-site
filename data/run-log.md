@@ -4354,3 +4354,7 @@ Tonight was a lounges night (day 23, modulo 3 = 2). Cigar growth was off, so I a
 **News and calendar:** I added one news brief and one calendar entry for J.C. Newman's The American Speaker Cannon (Cigar Dojo, released December 22). Cigar Coop pages were blocked (403), so I left out the Lure "Last Cast III" item I saw there.
 
 **Prices:** I recorded three JR Cigars box prices (Romeo y Julieta Reserva Real Toro, Liga Privada T52 Toro, Montecristo Epic Toro), all unchanged since July. I skipped My Father Le Bijou 1922 Toro because JR shows it as sold out. I did a few checks instead of 30 to keep the run lean.
+
+**Lounges:** I looked for more ratings for Iwan Ries (Chicago) and King Corona (Tampa), which have one each. Search results showed Foursquare figures for both and a Google figure for Iwan Ries, but I couldn't open those pages to confirm them (login wall or 403). I found no TripAdvisor listing for either. I added nothing, so both stay "insufficient data".
+
+No score changes, queue changes or errors. The site build passed.
