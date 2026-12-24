@@ -4358,3 +4358,9 @@ Tonight was a lounges night (day 23, modulo 3 = 2). Cigar growth was off, so I a
 **Lounges:** I looked for more ratings for Iwan Ries (Chicago) and King Corona (Tampa), which have one each. Search results showed Foursquare figures for both and a Google figure for Iwan Ries, but I couldn't open those pages to confirm them (login wall or 403). I found no TripAdvisor listing for either. I added nothing, so both stay "insufficient data".
 
 No score changes, queue changes or errors. The site build passed.
+
+## 2026-12-24 — cigars rotation (weekday, lean run)
+
+Tonight was a cigars night (day 24, modulo 3 = 0). Cigar growth was on tonight.
+
+**Cigar growth (3 of 3):** I added three sizes to Drew Estate Liga Privada T52: Corona Doble (7 x 54), Corona Viva (6 x 46) and Coronets (4 x 32). All are listed on Drew Estate's own T52 page, and none was close in size to one already on file. No critic scores were catalogued, so all three show "insufficient data".
