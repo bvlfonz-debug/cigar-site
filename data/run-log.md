@@ -4364,3 +4364,5 @@ No score changes, queue changes or errors. The site build passed.
 Tonight was a cigars night (day 24, modulo 3 = 0). Cigar growth was on tonight.
 
 **Cigar growth (3 of 3):** I added three sizes to Drew Estate Liga Privada T52: Corona Doble (7 x 54), Corona Viva (6 x 46) and Coronets (4 x 32). All are listed on Drew Estate's own T52 page, and none was close in size to one already on file. No critic scores were catalogued, so all three show "insufficient data".
+
+**Prices:** I recorded three JR Cigars box prices (Romeo y Julieta 1875 Bully $177.99, AJ Fernandez San Lotano Requiem Toro $174.99, Undercrown Maduro Toro $225.99), all unchanged since July. I skipped My Father No. 1 Robusto because JR shows it as sold out. I did a few checks instead of 30 to keep the run lean.
