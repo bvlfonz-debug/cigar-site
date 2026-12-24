@@ -4366,3 +4366,9 @@ Tonight was a cigars night (day 24, modulo 3 = 0). Cigar growth was on tonight.
 **Cigar growth (3 of 3):** I added three sizes to Drew Estate Liga Privada T52: Corona Doble (7 x 54), Corona Viva (6 x 46) and Coronets (4 x 32). All are listed on Drew Estate's own T52 page, and none was close in size to one already on file. No critic scores were catalogued, so all three show "insufficient data".
 
 **Prices:** I recorded three JR Cigars box prices (Romeo y Julieta 1875 Bully $177.99, AJ Fernandez San Lotano Requiem Toro $174.99, Undercrown Maduro Toro $225.99), all unchanged since July. I skipped My Father No. 1 Robusto because JR shows it as sold out. I did a few checks instead of 30 to keep the run lean.
+
+**News and calendar:** I added one news brief and one calendar entry for the Davidoff Year of the Sheep Limited Edition 2027 (Cigar Aficionado, published November 18, so about five weeks old but not yet on the site). The halfwheel weekly news page was blocked (403), and I could not confirm the other December releases I saw in search summaries, so I left them out.
+
+**Other:** No new critic reviews were added, so no scores changed. Strength backfill: I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant or had conflicting sources on earlier nights, so I skipped them. Nothing was queued.
+
+The site build passed.
