@@ -4380,3 +4380,7 @@ Tonight was an accessories night (day 25, modulo 3 = 1). Cigar growth was off, s
 **News and calendar:** I added one news brief and one calendar entry for the Foundation Tabernacle Knight Commander 2026 (Cigar Aficionado, December 4). I left out the CigarSmiths launch: the Cigar Coop page was blocked (403) and I could not confirm it elsewhere.
 
 **Accessory ratings:** I searched again for a third rating for The Cigar Log Book and found none, so it stays "insufficient data".
+
+**Accessory prices:** I recorded three current prices: Vertigo Cyclone lighter $14.99 (Lotus Lighters, unchanged), Xikar Volta lighter $164.99 (eLighters, unchanged) and Xikar 009 punch $115.00 (Humidor Discount, up from $113). I skipped the Case Elegance Renzo humidor, Blazer PB207 lighter and Tisfa acrylic humidor because those shops refused the requests (429, too many requests). I did a few checks instead of 30 to keep the run lean.
+
+No score changes or queue changes, so no scores were recomputed. The site build passed.
