@@ -4372,3 +4372,11 @@ Tonight was a cigars night (day 24, modulo 3 = 0). Cigar growth was on tonight.
 **Other:** No new critic reviews were added, so no scores changed. Strength backfill: I filled none. The 5 remaining lines (Asylum, Bandolero, DBL, Garofalo, Gispert) are multi-variant or had conflicting sources on earlier nights, so I skipped them. Nothing was queued.
 
 The site build passed.
+
+## 2026-12-25 — accessories rotation (weekday, lean run)
+
+Tonight was an accessories night (day 25, modulo 3 = 1). Cigar growth was off, so I added no new cigars.
+
+**News and calendar:** I added one news brief and one calendar entry for the Foundation Tabernacle Knight Commander 2026 (Cigar Aficionado, December 4). I left out the CigarSmiths launch: the Cigar Coop page was blocked (403) and I could not confirm it elsewhere.
+
+**Accessory ratings:** I searched again for a third rating for The Cigar Log Book and found none, so it stays "insufficient data".
