@@ -4384,3 +4384,11 @@ Tonight was an accessories night (day 25, modulo 3 = 1). Cigar growth was off, s
 **Accessory prices:** I recorded three current prices: Vertigo Cyclone lighter $14.99 (Lotus Lighters, unchanged), Xikar Volta lighter $164.99 (eLighters, unchanged) and Xikar 009 punch $115.00 (Humidor Discount, up from $113). I skipped the Case Elegance Renzo humidor, Blazer PB207 lighter and Tisfa acrylic humidor because those shops refused the requests (429, too many requests). I did a few checks instead of 30 to keep the run lean.
 
 No score changes or queue changes, so no scores were recomputed. The site build passed.
+
+## 2026-12-26 — lounges rotation (lean run)
+
+Tonight was a lounges night (day 26, modulo 3 = 2). Cigar growth was on. Strength backfill only runs on cigar nights. It is Saturday, so no queue triage.
+
+**News and calendar:** I added one news brief and one calendar entry for the reblended Lampert 1593 Edición Oscura (Cigar Dojo, December 23).
+
+**Lounges:** I looked for more ratings for Iwan Ries (Chicago, one on file) and Churchill's Fine Cigars (Phoenix, two on file, one short of a score). Search summaries showed figures from Tripadvisor, Foursquare, MapQuest and Yahoo, but those pages would not open for me to confirm them (403, login wall or blank page). Churchill's own website shows a 4.7 figure, which I did not count as independent. I added nothing.
