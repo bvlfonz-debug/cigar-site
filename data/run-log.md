@@ -4392,3 +4392,5 @@ Tonight was a lounges night (day 26, modulo 3 = 2). Cigar growth was on. Strengt
 **News and calendar:** I added one news brief and one calendar entry for the reblended Lampert 1593 Edición Oscura (Cigar Dojo, December 23).
 
 **Lounges:** I looked for more ratings for Iwan Ries (Chicago, one on file) and Churchill's Fine Cigars (Phoenix, two on file, one short of a score). Search summaries showed figures from Tripadvisor, Foursquare, MapQuest and Yahoo, but those pages would not open for me to confirm them (403, login wall or blank page). Churchill's own website shows a 4.7 figure, which I did not count as independent. I added nothing.
+
+**Cigar growth (3 of 3):** I added Drew Estate Undercrown Shade Corona Viva (5 5/8 x 46) and Coronets (4 x 32), both listed on Drew Estate's own page. I also added Herrera Estelí Norteño Short Corona Gorda (4 3/4 x 48), with its Cigar Aficionado rating of 86. One rating is not enough for a score, so all three show "insufficient data". I skipped the Norteño Toro Especial because shops disagree on its size (6 x 50 or 6 x 52), and left the Lonsdale Deluxe for another night.
