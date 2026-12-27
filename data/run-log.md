@@ -4408,3 +4408,9 @@ Tonight was a cigars night (day 27, modulo 3 = 0). Cigar growth was off, so I ad
 **Prices:** I recorded six JR Cigars box prices: Padrón 1964 Exclusivo Maduro $409.99, Rocky Patel Decade Toro $256.99, Flor de las Antillas Robusto $161.99, Montecristo White Churchill $450.99, Partagas No. 10 $88.99 and Macanudo Duke of Windsor $269.99.
 
 **Strength backfill:** I filled two: Henry Clay (medium-full, from JR Cigars) and Kristoff TAA Exclusive 2023 (mild, from Neptune Cigar). I skipped Hightower (sources disagree) and both Kristoff PCA 2024 and Joya Cuatro Cinco Europa (no strength found).
+
+**Price checks not recorded:** This run got well short of the usual 30. JR shows My Father Le Bijou 1922 Toro, Hemingway Short Story, Decade Robusto and Le Careme Hermoso No. 1 as sold out. Five JR listing pages (Camacho Corojo, Alec Bradley Prensado, Le Careme, Liga Privada No. 9, Montecristo Classic) came back empty, the older No. 9 Toro address I tried returned "not found", and the Reserva Real Belicoso page did not make clear which pack its price was for.
+
+**Weekly queue triage:** No queued item proposes a new brand, line, lounge, city, factory or accessory category, so I approved, rejected and added nothing. Many open items do suggest extra sizes or awards for cigars already on file; I did not work through those tonight, and they stay in the queue.
+
+**Other:** No new critic reviews, so no scores changed. Nothing new was queued. The site build passed.
