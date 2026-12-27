@@ -4398,3 +4398,13 @@ Tonight was a lounges night (day 26, modulo 3 = 2). Cigar growth was on. Strengt
 **Prices:** I recorded two JR Cigars box prices, both unchanged since July (Montecristo Classic No. 2 $415.99, AJ Fernandez New World Toro $167.99). I skipped My Father Le Bijou 1922 Toro because JR shows it as sold out. I did a few checks instead of 30 to keep the run lean.
 
 **Other:** Nothing was queued. The site build passed before each commit.
+
+## 2026-12-27 — cigars rotation (Sunday)
+
+Tonight was a cigars night (day 27, modulo 3 = 0). Cigar growth was off, so I added no new cigars.
+
+**News and calendar:** I added three news briefs, each with a calendar entry: Lure's The Last Cast 2026 (Cigar Journal), the CigarSmiths debut (Cigar Dojo) and Sinistro's Mr. Black Gold (Cigar Dojo). I left out a Wendell Cigar Co. single-shop exclusive. A Cigar Coop page was blocked (403), so I used Cigar Dojo for CigarSmiths.
+
+**Prices:** I recorded six JR Cigars box prices: Padrón 1964 Exclusivo Maduro $409.99, Rocky Patel Decade Toro $256.99, Flor de las Antillas Robusto $161.99, Montecristo White Churchill $450.99, Partagas No. 10 $88.99 and Macanudo Duke of Windsor $269.99.
+
+**Strength backfill:** I filled two: Henry Clay (medium-full, from JR Cigars) and Kristoff TAA Exclusive 2023 (mild, from Neptune Cigar). I skipped Hightower (sources disagree) and both Kristoff PCA 2024 and Joya Cuatro Cinco Europa (no strength found).
