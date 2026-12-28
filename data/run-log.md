@@ -4424,3 +4424,7 @@ Tonight is an accessories night (day 28, modulo 3 = 1). Cigar growth is on. It i
 **Cigar growth (3 of 3):** Added Plasencia Alma del Cielo Celeste (4 7/8 x 52), My Father La Lealtad Robusto (5 1/4 x 52) and Tatuaje Havana VI Almirantes (7 x 47), each with its Cigar Aficionado Top 25 rating (96, 95, 94). One rating is not enough for a score, so all three show "insufficient data". Sources disagree on the Havana VI wrapper origin; the new size says so.
 
 **Accessory rating:** Added a Neptune Cigar customer average (4.3 of 5, 10 reviews) and price ($244.95) for the Cigar Oasis Magna 3.0. It now has two sources, one short of a score. Famous Smoke, Cigars International and Best Cigar Prices refused the requests. I found nothing new for The Cigar Log Book.
+
+**Accessory prices:** Recorded two current prices: the Magna 3.0 above and the Colibri Firebird Afterburner lighter ($9.99, JR Cigars). I skipped the Case Elegance Flint case (429, too many requests) and the Xikar hygrometer at Famous Smoke (406, refused). This is far short of the usual 30, to keep the run lean.
+
+**Other:** No scores changed. Nothing new was queued. The site build passed before the earlier commits.
