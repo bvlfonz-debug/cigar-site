@@ -4414,3 +4414,9 @@ Tonight was a cigars night (day 27, modulo 3 = 0). Cigar growth was off, so I ad
 **Weekly queue triage:** No queued item proposes a new brand, line, lounge, city, factory or accessory category, so I approved, rejected and added nothing. Many open items do suggest extra sizes or awards for cigars already on file; I did not work through those tonight, and they stay in the queue.
 
 **Other:** No new critic reviews, so no scores changed. Nothing new was queued. The site build passed.
+
+## 2026-12-28 — accessories rotation (lean run)
+
+Tonight is an accessories night (day 28, modulo 3 = 1). Cigar growth is on. It is Monday, so no queue triage.
+
+**News:** Added a brief on Cigar Aficionado naming the La Aroma de Cuba Mi Amor Churchill its 2026 Cigar of the Year, and recorded the 97 rating on that cigar. No calendar entry, since it is an award and not a new release. I left out an OpusX 25th sizes item and a Pangea release because a second search could not confirm them.
