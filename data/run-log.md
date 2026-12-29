@@ -4436,3 +4436,11 @@ Tonight was a lounges night (day 29, modulo 3 = 2). Cigar growth was off, so I a
 **News and calendar:** I added one news brief and one calendar entry for Plasencia's El Año de la Cabra, the Year of the Goat limited edition (Cigar Aficionado, November 3). A halfwheel weekly news page was blocked (403), so I did not use it.
 
 **Prices:** I recorded one JR Cigars box price: Padrón Family Reserve 44 Years $366.99 (unchanged). JR shows Rocky Patel Decade Robusto and My Father No. 1 Robusto as sold out, so I recorded neither. This is far short of the usual 30, to keep the run lean.
+
+I also checked My Father Le Bijou 1922 Toro, Hemingway Short Story and Le Careme Hermoso No. 1 at JR. All three show as sold out, so I recorded no price for them.
+
+**Lounges:** I added no new ratings, so no lounge scores changed. I looked at Churchill's (Phoenix), The Louisville Cigar Company, Stogies on Grand (St. Paul), Cigar Factory New Orleans and The Smoking Cave (Highlands Ranch). Search summaries quoted scores for some of them, but I could not confirm those on the pages themselves: Tripadvisor and CigarFinder refused access (403), Foursquare showed only a login page, and the MapQuest pages I opened showed review counts but no star score.
+
+**For you to know:** MapQuest labels The Louisville Cigar Company "Closed" at the top of its page. This may only mean closed at the time it was viewed, so I changed nothing.
+
+**Other:** No new critic reviews, so no cigar or accessory scores changed. Nothing was queued. The site build passed before the earlier commit, and nothing but this log has changed since.
