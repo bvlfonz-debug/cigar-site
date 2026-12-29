@@ -4428,3 +4428,11 @@ Tonight is an accessories night (day 28, modulo 3 = 1). Cigar growth is on. It i
 **Accessory prices:** Recorded two current prices: the Magna 3.0 above and the Colibri Firebird Afterburner lighter ($9.99, JR Cigars). I skipped the Case Elegance Flint case (429, too many requests) and the Xikar hygrometer at Famous Smoke (406, refused). This is far short of the usual 30, to keep the run lean.
 
 **Other:** No scores changed. Nothing new was queued. The site build passed before the earlier commits.
+
+## 2026-12-29 — lounges rotation (lean run)
+
+Tonight was a lounges night (day 29, modulo 3 = 2). Cigar growth was off, so I added no new cigars. It is Tuesday, so no queue triage, and strength backfill only runs on cigar nights.
+
+**News and calendar:** I added one news brief and one calendar entry for Plasencia's El Año de la Cabra, the Year of the Goat limited edition (Cigar Aficionado, November 3). A halfwheel weekly news page was blocked (403), so I did not use it.
+
+**Prices:** I recorded one JR Cigars box price: Padrón Family Reserve 44 Years $366.99 (unchanged). JR shows Rocky Patel Decade Robusto and My Father No. 1 Robusto as sold out, so I recorded neither. This is far short of the usual 30, to keep the run lean.
