@@ -4444,3 +4444,15 @@ I also checked My Father Le Bijou 1922 Toro, Hemingway Short Story and Le Careme
 **For you to know:** MapQuest labels The Louisville Cigar Company "Closed" at the top of its page. This may only mean closed at the time it was viewed, so I changed nothing.
 
 **Other:** No new critic reviews, so no cigar or accessory scores changed. Nothing was queued. The site build passed before the earlier commit, and nothing but this log has changed since.
+
+## 2026-12-30 — cigars rotation (lean run)
+
+Tonight is a cigars night (day 30, modulo 3 = 0). Cigar growth is on. It is Wednesday, so no queue triage.
+
+**News and calendar:** I added one news brief and one calendar entry for Reinado's new Patria y Vida toro (Cigar Dojo, December 29).
+
+**For you to know:** Cigar Dojo also reports (December 28) a U.S. military strike on Cuba. This is a serious claim that I did not verify with a general news outlet, and it is not really a cigar product story, so I did not publish anything about it.
+
+**Prices:** I recorded nine JR Cigars box prices, all the same as last checked in July. I skipped Montecristo Epic Toro (page did not clearly say it was in stock). This is short of the usual 30, to keep the run lean.
+
+**Strength backfill:** Filled Gispert (mild-medium). Skipped Asylum, Garofalo and DBL (strength differs between versions or none is stated) and Bandolero Serie T (shops disagree).
