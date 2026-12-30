@@ -4456,3 +4456,9 @@ Tonight is a cigars night (day 30, modulo 3 = 0). Cigar growth is on. It is Wedn
 **Prices:** I recorded nine JR Cigars box prices, all the same as last checked in July. I skipped Montecristo Epic Toro (page did not clearly say it was in stock). This is short of the usual 30, to keep the run lean.
 
 **Strength backfill:** Filled Gispert (mild-medium). Skipped Asylum, Garofalo and DBL (strength differs between versions or none is stated) and Bandolero Serie T (shops disagree).
+
+**Cigar growth (3 of 3):** Added Foundation The Wise Man Maduro Lancero (7 x 40), Romeo y Julieta Reserva Real Nicaragua Profundo Churchill (7 x 50, new line) and Espinosa's 601 Blue Label Maduro 20th Anniversary (6 3/4 x 56, new line). Each has its Cigar Aficionado Top 25 rating of 95. One rating is not enough for a score, so all three show "insufficient data". The Top 25 pages give only the year, so I dated the ratings December 17, the day the list's winner was announced.
+
+**Queued:** One note on the Wise Man Lancero, where sources disagree on wrapper and length. The new page says so.
+
+**Scores:** No published scores changed. The site build passed.

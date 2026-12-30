@@ -2558,5 +2558,17 @@
     ],
     "proposed_action": "Research Michigan's smoke-free air law cigar-bar/retail-tobacconist exemption for this specific location (or call the venue directly) and record indoor_smoking_status/indoor_smoking_note once confirmed. Note: db-tools.mjs currently has no update-lounge command for existing facts fields — that would need to be added, or the fields set directly, when this is picked up.",
     "decision": null
+  },
+  {
+    "item": "Foundation The Wise Man Maduro Lancero: wrapper and length differ between sources",
+    "path": "/cigars/foundation-cigar-co/the-wise-man-maduro/lancero/",
+    "reason": "conflicting_facts",
+    "why_flagged": "Cigar Aficionado lists a Connecticut Broadleaf wrapper and 7 x 40; the line is on file with a Mexican San Andres wrapper, and launch coverage and some shops give 7 1/2 x 40.",
+    "sources_found": [
+      "https://www.cigaraficionado.com/top25cigar/the-wise-man-maduro-lancero-2026",
+      "https://www.cigaraficionado.com/article/the-wise-man-maduro-gets-a-lancero"
+    ],
+    "proposed_action": "Confirm with Foundation's own site; no change needed unless it disagrees with what is on file.",
+    "decision": null
   }
 ]
