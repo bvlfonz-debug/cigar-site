@@ -4462,3 +4462,15 @@ Tonight is a cigars night (day 30, modulo 3 = 0). Cigar growth is on. It is Wedn
 **Queued:** One note on the Wise Man Lancero, where sources disagree on wrapper and length. The new page says so.
 
 **Scores:** No published scores changed. The site build passed.
+
+## 2026-12-31 — accessories rotation (lean run)
+
+Tonight is an accessories night (day 31, modulo 3 = 1). Cigar growth is off. It is Thursday, so no queue triage, and strength backfill only runs on cigar nights.
+
+**News and calendar:** Added two news briefs, each with a calendar entry: Blackbird's 10th anniversary cigar, due at PCA 2027 (Cigar Dojo), and Principle's Time-to-Burn: Codex, due January 1 (Cigar Journal).
+
+**Accessory prices:** Recorded four current prices from the sellers' own sites: Colibri Julius lighter $135, Prestige Onyx humidor $95, Case Elegance Flint case $99.77 and TISFA acrylic humidor $19.98. Blazer PB207 is sold out at Simrell, so I did not record it. A few other product pages returned "not found". This is far short of the usual 30, to keep the run lean.
+
+**Queued:** The Cigar Caddy travel humidor at Northwoods now shows $22.99, down from $35.99. That is a big change, so it is waiting for your look and is not on the site.
+
+**Accessory ratings:** No new ratings, so no scores changed. The Cigar Oasis Magna 3.0 still needs one more source. Cigars International and Thompson refused the page requests and Northwoods said "too many requests", so I did not use numbers that only appeared in search summaries. I found nothing for The Cigar Log Book.
