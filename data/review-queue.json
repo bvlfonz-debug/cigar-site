@@ -2570,5 +2570,16 @@
     ],
     "proposed_action": "Confirm with Foundation's own site; no change needed unless it disagrees with what is on file.",
     "decision": null
+  },
+  {
+    "item": "Cigar Caddy 5-Count Travel Humidor price drop at Northwoods (2026-12-31)",
+    "path": "/accessories/travel-cases/5-count-travel-humidor",
+    "reason": "price_swing",
+    "why_flagged": "Northwoods now lists $22.99 (black, red, green, tan) and $28.99 (Black XL); we last recorded $35.99. That is more than a 25% change, and it is unclear which version the old price was for.",
+    "sources_found": [
+      "https://www.northwoodshumidors.com/products/cigar-caddy-5-cigar-travel-humidors"
+    ],
+    "proposed_action": "Confirm the current price for the standard version and record it if correct.",
+    "decision": null
   }
 ]
