@@ -564,6 +564,14 @@ const commands = {
     return { ok: true, accessory_id: result.lastInsertRowid };
   },
 
+  // Text-only correction, e.g. when a new source makes an old summary stale.
+  'update-accessory-copy'(payload) {
+    const { accessory } = resolveAccessory(payload.path);
+    if (payload.summary_review == null) fail('update-accessory-copy requires "summary_review"');
+    db.prepare('UPDATE accessory SET summary_review = ? WHERE id = ?').run(payload.summary_review, accessory.id);
+    return { ok: true };
+  },
+
   'add-accessory-review'(payload) {
     const { accessory } = resolveAccessory(payload.path);
     const required = ['source_name', 'score', 'score_scale', 'review_date', 'url'];

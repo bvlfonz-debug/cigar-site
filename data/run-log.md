@@ -4474,3 +4474,17 @@ Tonight is an accessories night (day 31, modulo 3 = 1). Cigar growth is off. It 
 **Queued:** The Cigar Caddy travel humidor at Northwoods now shows $22.99, down from $35.99. That is a big change, so it is waiting for your look and is not on the site.
 
 **Accessory ratings:** No new ratings, so no scores changed. The Cigar Oasis Magna 3.0 still needs one more source. Cigars International and Thompson refused the page requests and Northwoods said "too many requests", so I did not use numbers that only appeared in search summaries. I found nothing for The Cigar Log Book.
+
+## 2027-01-01 — accessories rotation (lean run)
+
+Tonight is an accessories night (day 1, modulo 3 = 1). Cigar growth is off. It is Friday, so no queue triage, and strength backfill only runs on cigar nights.
+
+**News and calendar:** Added one news brief and one calendar entry: Davidoff's Winston Churchill Limited Edition 2027, due January 21 (Premium Cigar Association).
+
+**Accessory prices:** Recorded three current prices: Colibri V-cut cutter $81 (Humidor Discount), Xikar EX lighter $74.99 (Watch City), Xikar Xi1 cutter $68 (Neptune, black). This is far short of the usual 30, to keep the run lean. The Capri humidor page and the Zippo insert search returned "not found". The Xikar Ash Can page did not say whether it was in stock, so I recorded nothing for it.
+
+**Score:** The Xikar Xi1 cutter now has a score of 98, after adding customer averages from Neptune Cigar (81 reviews) and Holt's (3 reviews). Please note that all three sources are shop customer ratings, with no professional critic. The page summary now says so.
+
+**A small code change:** I added one command (`update-accessory-copy`) to the database tool, because there was no way to correct that summary.
+
+**Skipped:** halfwheel and Cigar Coop refused page requests (403), as did two pages with Xi1 reviews. Nothing was queued.
