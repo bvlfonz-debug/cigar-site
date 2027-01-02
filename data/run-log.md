@@ -4494,3 +4494,5 @@ Tonight is an accessories night (day 1, modulo 3 = 1). Cigar growth is off. It i
 Tonight is a lounges night (day 2, modulo 3 = 2). Cigar growth is on. It is Saturday, so no queue triage, and strength backfill only runs on cigar nights.
 
 **News and calendar:** Added two news briefs (both from Cigar Dojo): J.C. Newman's The American Speaker Cannon (December 22) and the Kelner LE 81 (December 1). I linked the Speaker Cannon brief to its existing calendar entry and added a new entry for the Kelner. halfwheel refused the page request (403).
+
+**Prices:** Recorded four Atlantic Cigar box prices: Tatuaje Black Label Corona Gorda $183.75 (was $189), Illusione Epernay Le Taureau $324, Davidoff Nicaragua Toro $306 and Oliva Serie O Maduro Double Toro $80.42 (last three unchanged). I skipped Viaje The Shiv because its page says both "In Stock" and "Sold Out". This is far short of the usual 30, to keep the run lean.
