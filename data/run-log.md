@@ -4488,3 +4488,9 @@ Tonight is an accessories night (day 1, modulo 3 = 1). Cigar growth is off. It i
 **A small code change:** I added one command (`update-accessory-copy`) to the database tool, because there was no way to correct that summary.
 
 **Skipped:** halfwheel and Cigar Coop refused page requests (403), as did two pages with Xi1 reviews. Nothing was queued.
+
+## 2027-01-02 — lounges rotation (lean run)
+
+Tonight is a lounges night (day 2, modulo 3 = 2). Cigar growth is on. It is Saturday, so no queue triage, and strength backfill only runs on cigar nights.
+
+**News and calendar:** Added two news briefs (both from Cigar Dojo): J.C. Newman's The American Speaker Cannon (December 22) and the Kelner LE 81 (December 1). I linked the Speaker Cannon brief to its existing calendar entry and added a new entry for the Kelner. halfwheel refused the page request (403).
