@@ -2581,5 +2581,17 @@
     ],
     "proposed_action": "Confirm the current price for the standard version and record it if correct.",
     "decision": null
+  },
+  {
+    "item": "J.C. Newman The American: wrapper (and binder/filler) on file differ from manufacturer",
+    "path": null,
+    "reason": "conflicting_facts",
+    "why_flagged": "The maker page and the catalog disagree on the blend.",
+    "sources_found": [
+      "https://www.jcnewman.com/cigar/the-american/",
+      "https://cigardojo.com/2026/12/j-c-newman-releases-speaker-cannon/"
+    ],
+    "proposed_action": "The line says US Connecticut Shade wrapper. The maker page says Florida Sun Grown wrapper, Connecticut Broadleaf binder, Pennsylvania Mennonite and Connecticut Havana filler. Approve to correct the line.",
+    "decision": null
   }
 ]

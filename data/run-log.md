@@ -4496,3 +4496,7 @@ Tonight is a lounges night (day 2, modulo 3 = 2). Cigar growth is on. It is Satu
 **News and calendar:** Added two news briefs (both from Cigar Dojo): J.C. Newman's The American Speaker Cannon (December 22) and the Kelner LE 81 (December 1). I linked the Speaker Cannon brief to its existing calendar entry and added a new entry for the Kelner. halfwheel refused the page request (403).
 
 **Prices:** Recorded four Atlantic Cigar box prices: Tatuaje Black Label Corona Gorda $183.75 (was $189), Illusione Epernay Le Taureau $324, Davidoff Nicaragua Toro $306 and Oliva Serie O Maduro Double Toro $80.42 (last three unchanged). I skipped Viaje The Shiv because its page says both "In Stock" and "Sold Out". This is far short of the usual 30, to keep the run lean.
+
+**Cigar growth (3 of 3):** Added J.C. Newman The American Speaker Cannon (6 x 60), Plasencia El Año de la Cabra (6 1/4 x 60, new line, medium-full per the company) and Kelner LE 81 (7 x 52, new brand and line, medium per Cigar Dojo, one source). I found no flavor reviews I could use, so the pages describe size and blend only, and show "insufficient data". All three calendar entries now link to their pages.
+
+**Queued:** (1) Our page for The American lists a Connecticut Shade wrapper, but J.C. Newman's own site says Florida Sun Grown, with a different binder and filler too. I did not change the existing line; please approve the correction. The new Speaker Cannon page mentions the difference. (2) The database automatically noted that Kelner's founding year is not yet sourced.
