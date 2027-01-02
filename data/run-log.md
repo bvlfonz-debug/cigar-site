@@ -4500,3 +4500,7 @@ Tonight is a lounges night (day 2, modulo 3 = 2). Cigar growth is on. It is Satu
 **Cigar growth (3 of 3):** Added J.C. Newman The American Speaker Cannon (6 x 60), Plasencia El Año de la Cabra (6 1/4 x 60, new line, medium-full per the company) and Kelner LE 81 (7 x 52, new brand and line, medium per Cigar Dojo, one source). I found no flavor reviews I could use, so the pages describe size and blend only, and show "insufficient data". All three calendar entries now link to their pages.
 
 **Queued:** (1) Our page for The American lists a Connecticut Shade wrapper, but J.C. Newman's own site says Florida Sun Grown, with a different binder and filler too. I did not change the existing line; please approve the correction. The new Speaker Cannon page mentions the difference. (2) The database automatically noted that Kelner's founding year is not yet sourced.
+
+**Lounges:** No new ratings, so no lounge scores changed. Churchill's (Phoenix) has two ratings and needs one more. Foursquare showed only a login page, and Atly shows a score without saying how it is worked out, so I used neither. I did not look for new lounges.
+
+**Other:** I added a source note for the Kelner brand. No new critic reviews. The site build passed.
